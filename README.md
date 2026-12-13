@@ -31,4 +31,8 @@ Checklists позволяет создавать произвольное кол
 
 ## Видео работы приложения
 
-_добавить ниже после записи демонстрации_
+https://github.com/PaulRommel/checklists/raw/main/docs/demo.mp4
+
+<video src="docs/demo.mp4" controls width="320"></video>
+
+(если видео не воспроизводится прямо на странице GitHub — скачайте файл [docs/demo.mp4](docs/demo.mp4))
